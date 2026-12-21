@@ -7,20 +7,10 @@ export const globeText = {
 
 
 export const globeConfig = {
-
-  // Use the exact English names from src/data/world.json (e.g. 'Bangladesh', 'United States of America').
-  // Sameer is from Bangladesh, Mandy is from Nepal and most of the devs and founder of APW labs (shabd bro) reside in India.
-  // I will edit when new members comes
-  highlighted: ['Bangladesh', 'India', 'Nepal'],
-
-  // Which point on Earth faces the viewer when the page loads.
+  highlighted: ['Bangladesh', 'India', 'Nepal', 'United States of America', 'Russia'],
   start: { lon: 85, lat: 22 },
-
-  // Rotation. speed is degrees per second (0 = still).
   autoRotate: true,
   speed: 6,
-
-  // Show faint latitude / longitude lines.
   graticule: true,
 }
 
