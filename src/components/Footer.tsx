@@ -7,7 +7,7 @@ export default function Footer() {
                     <a href="https://github.com/AndroidPortWorld" target="_blank" rel="noopener">AndroidPortWorld</a>
                 </span>
                 <span>
-                    <a href="https://github.com/APW-Labs" target="_blank" rel="noopener">GitHub</a>{' '}
+                    <a href="https://github.com/apwlabs" target="_blank" rel="noopener">GitHub</a>{' '}
                     <a href="https://www.linkedin.com/company/apw-labs" target="_blank" rel="noopener">LinkedIn</a>{' '}
                     <a href="https://t.me/APWLabs" target="_blank" rel="noopener">Telegram</a>{' '}
                     <a href="https://t.me/APWLabsDiscussion" target="_blank" rel="noopener">Discussion</a>

@@ -1,1 +1,1 @@
-export const SITE_URL = "https://apw-labs.github.io";
+export const SITE_URL = "https://apwlabs.github.io";

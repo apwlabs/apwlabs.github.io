@@ -8,7 +8,7 @@ const lines: React.ReactNode[] = [
     <>{d('[')}BOOT{d(']')} loading modules: android, cloud, desktop, edge-ai... <span className="w">OK</span></>,
     <>{d('[')}BOOT{d(']')} checking restrictions... <span className="o">NONE FOUND</span></>,
     <>{d('[')}BOOT{d(']')} checking deadlines... <span className="o">NONE FOUND</span></>,
-    <>{d('[')}BOOT{d(']')} starting apw-labs.service... <span className="w">OK</span></>,
+    <>{d('[')}BOOT{d(']')} starting apwlabs.service... <span className="w">OK</span></>,
     '',
     <span className="w">&gt; welcome, contributor_</span>,
 ];

@@ -8,7 +8,7 @@
 
 <p><strong>Tech Stack:</strong> Next.js &bull; TypeScript</p>
 
-<p>Deployed on <a href="https://apw-labs.github.io/">GitHub Pages</a></p>
+<p>Deployed on <a href="https://apwlabs.github.io/">GitHub Pages</a></p>
 
 ---
 

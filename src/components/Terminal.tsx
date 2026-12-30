@@ -47,7 +47,7 @@ export default function Terminal() {
         say('$ ' + v, 'var(--hi)');
         if (v === 'clear') { setLines([]); setShowIntro(false); return }
         if (commands[v] !== undefined) {
-            if (v === 'repo') setTimeout(() => window.open('https://github.com/APW-Labs', '_blank'), 400);
+            if (v === 'repo') setTimeout(() => window.open('https://github.com/apwlabs', '_blank'), 400);
             say(commands[v], v === 'sudo' ? 'var(--or-t)' : undefined);
         } else {
             say('command not found: ' + v + ' — type help for the list.', 'var(--dim)');
@@ -60,7 +60,7 @@ export default function Terminal() {
                 <i style={{ background: 'var(--or)' }}></i>
                 <i style={{ background: 'var(--lime)' }}></i>
                 <i style={{ background: 'var(--cy)' }}></i>
-                <span style={{ marginLeft: 8, color: 'var(--dim)' }}>contributor@apw-labs: ~</span>
+                <span style={{ marginLeft: 8, color: 'var(--dim)' }}>contributor@apwlabs: ~</span>
             </div>
             <div className="out" id="out" aria-live="polite" ref={outRef}>
                 {showIntro &&
